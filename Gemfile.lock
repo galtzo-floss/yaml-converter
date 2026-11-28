@@ -629,7 +629,7 @@ DEPENDENCIES
   kettle-soup-cover (~> 3.0, >= 3.0.17)
   kettle-test (~> 2.0, >= 2.0.30)
   mutex_m (~> 0.2)
-  nomono (~> 1.1, >= 1.1.18)
+  nomono (~> 1.1, >= 1.1.19)
   ostruct (~> 0.6, >= 0.6.1)
   rake (~> 13.0)
   rbs (>= 4.2.0)
