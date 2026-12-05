@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.2.9] - 2026-12-05
+
+- TAG: [v0.2.9][0.2.9t]
+- COVERAGE: 92.49% -- 419/453 lines in 10 files
+- BRANCH COVERAGE: 67.28% -- 109/162 branches in 10 files
+- 73.44% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -53,17 +72,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.2.8] - 2026-11-15
 
@@ -318,7 +331,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Security
 
-[Unreleased]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.8...HEAD
+[Unreleased]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.9...HEAD
+[0.2.9]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.8...v0.2.9
+[0.2.9t]: https://github.com/galtzo-floss/yaml-converter/releases/tag/v0.2.9
 [0.2.8]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.7...v0.2.8
 [0.2.8t]: https://github.com/galtzo-floss/yaml-converter/releases/tag/v0.2.8
 [0.2.7]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.6...v0.2.7
