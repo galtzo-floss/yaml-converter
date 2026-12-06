@@ -22,9 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 14 project files since the last release:
-  - workflows (14)
-
 ### Deprecated
 
 ### Removed
@@ -32,6 +29,18 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.2.10] - 2026-12-05
+
+- TAG: [v0.2.10][0.2.10t]
+- COVERAGE: 92.49% -- 419/453 lines in 10 files
+- BRANCH COVERAGE: 67.28% -- 109/162 branches in 10 files
+- 73.44% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 14 project files since the last release:
+  - workflows (14)
 
 ## [0.2.9] - 2026-12-05
 
@@ -334,7 +343,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Security
 
-[Unreleased]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.9...HEAD
+[Unreleased]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.10...HEAD
+[0.2.10]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.9...v0.2.10
+[0.2.10t]: https://github.com/galtzo-floss/yaml-converter/releases/tag/v0.2.10
 [0.2.9]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.8...v0.2.9
 [0.2.9t]: https://github.com/galtzo-floss/yaml-converter/releases/tag/v0.2.9
 [0.2.8]: https://github.com/galtzo-floss/yaml-converter/compare/v0.2.7...v0.2.8
